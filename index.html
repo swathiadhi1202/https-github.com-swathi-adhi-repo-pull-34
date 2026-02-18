@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Recipe Browser</title>
+  <style>
+    body { font-family: sans-serif; margin: 2rem; }
+    .controls { margin-bottom: 1rem; }
+    .controls button { margin-right: 0.5rem; }
+    .recipe { border: 1px solid #ccc; padding: 1rem; margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Recipe Browser</h1>
+
+  <div class="controls">
+    <strong>Filter:</strong>
+    <button id="allBtn">All</button>
+    <button id="easyBtn">Easy</button>
+    <button id="mediumBtn">Medium</button>
+    <button id="hardBtn">Hard</button>
+    <button id="quickBtn">Quick &lt; 30 mins</button>
+  </div>
+
+  <div class="controls">
+    <strong>Sort:</strong>
+    <button id="sortNameBtn">By Name</button>
+    <button id="sortTimeBtn">By Time</button>
+  </div>
+
+  <div id="recipeList"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
